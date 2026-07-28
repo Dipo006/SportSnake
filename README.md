@@ -113,11 +113,11 @@ SportSnake/
 
 ### Gameplay
 
-*Screenshot coming soon.*
+![Gameplay](gameplay.png.png)
 
 ### Game Over Screen
 
-*Screenshot coming soon.*
+![Game Over](game-over.png.png)
 
 ---
 
